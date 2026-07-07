@@ -1,38 +1,48 @@
 # Java Interview Preparation 🚀
 
-## About This Repository
+## About Me
 
-This repository contains my interview preparation and hands-on practice for:
+Hi, I'm Sivaji.
 
-- Java
-- Spring Boot
-- Microservices
-- Python
-- Generative AI
-- Agentic AI
-- Git & GitHub
+I have 3+ years of experience as a Java Developer and I'm preparing for Java Backend Developer interviews.
 
-## Goal
+This repository contains my daily practice, coding exercises, interview notes, and projects.
 
-I am preparing for Java Backend Developer interviews by building practical examples, solving coding problems, and creating mini projects.
-
-## Repository Structure
-
-```
-src/
-notes/
-README.md
-```
+---
 
 ## Technologies
 
-- Java 21
-- IntelliJ IDEA
+- Core Java
+- Java 8+
+- Collections
+- Multithreading
+- Spring Boot
+- Microservices
+- MySQL
 - Git
-- GitHub
-- Maven (Coming Soon)
-- Spring Boot (Coming Soon)
+- Python
+- Generative AI
+- Agentic AI
 
-## Mentor
+---
 
-This repository is part of my structured learning journey with ChatGPT as my mentor.
+## Repository Roadmap
+
+- [ ] Core Java
+- [ ] Collections
+- [ ] Java 8
+- [ ] Exception Handling
+- [ ] Multithreading
+- [ ] JVM
+- [ ] Spring Boot
+- [ ] Microservices
+- [ ] MySQL
+- [ ] Python
+- [ ] GenAI
+- [ ] Agentic AI
+
+---
+
+## Goal
+
+To become a strong Java Backend Engineer and crack product and service company interviews.
