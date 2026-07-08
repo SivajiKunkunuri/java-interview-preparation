@@ -43,6 +43,11 @@ This repository contains my daily practice, coding exercises, interview notes, a
 
 ---
 
+## Progress
+✅ Day 1 - JVM, String Internals, HashMap
+✅ Day 2 - Collections & Java 8
+
+
 ## Goal
 
 To become a strong Java Backend Engineer and crack product and service company interviews.
