@@ -46,6 +46,7 @@ This repository contains my daily practice, coding exercises, interview notes, a
 ## Progress
 ✅ Day 1 - JVM, String Internals, HashMap
 ✅ Day 2 - Collections & Java 8
+✅ Day 3 - Multithreading & Concurrency
 
 
 ## Goal
